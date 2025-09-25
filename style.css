@@ -1,0 +1,69 @@
+
+    /* Base */
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f0f4f8;
+      color: #111;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem 0;
+    }
+
+    /* Seções (balões) */
+    .section {
+      max-width: 800px;
+      width: 90%;
+      margin: 2rem 0;
+      padding: 3rem 2rem;
+      border-radius: 30px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+      text-align: center;
+      opacity: 0;
+      transform: translateY(50px) scale(0.95);
+      transition: all 1s ease;
+    }
+
+    .section.visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    /* Diferentes degradês para cada balão */
+    .intro { background: linear-gradient(135deg, #4facfe, #05b0b9); }
+    .perfil { background: linear-gradient(135deg, #3a7bd5, #3a6073); }
+    .frustracoes { background: linear-gradient(135deg, #1e3c72, #2a5298); }
+    .cenario-atual { background: linear-gradient(135deg, #2c3e50, #4ca1af); }
+    .cenario { background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); }
+
+    /* Caixinhas de texto internas */
+    .text-box {
+      background: rgba(255,255,255,0.15);
+      padding: 1rem 1.5rem;
+      border-radius: 15px;
+      margin-bottom: 1rem;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      color: #f0f4ff;
+    }
+
+    /* Tipografia */
+    h1, h2 {
+      font-weight: 600;
+      margin-bottom: 1rem;
+      color: #fff;
+    }
+    h1 { font-size: 2.8rem; }
+    h2 { font-size: 2.2rem; }
+    p {
+      font-size: 1.2rem;
+      line-height: 1.6;
+      margin-bottom: 1rem;
+    }
+
+    /* Avatar */
+    .avatar {
+      margin-bottom: 2rem;
+    }

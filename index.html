@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Persona: Dona Lúcia</title>
+  <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.8.1/dist/dotlottie-wc.js" type="module"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Seção 1: Apresentação -->
+  <div class="section intro">
+    <div class="avatar">
+      <dotlottie-wc 
+        src="https://lottie.host/dc503e3f-ab56-4247-a2bf-8ed6e65ce94f/JeBjETo5gU.lottie" 
+        style="width: 300px;height: 300px" 
+        autoplay loop>
+      </dotlottie-wc>
+    </div>
+    <h1>Dona Lúcia Pereira</h1>
+    <div class="text-box">
+      67 anos, aposentada, mora em Recife - PE.
+    </div>
+    <div class="text-box">
+      Quer usar o Gov.br para realizar sua prova de vida digital do INSS e acessar seus benefícios sem sair de casa.
+    </div>
+  </div>
+
+  <!-- Seção 2: Perfil -->
+  <div class="section perfil">
+    <div class="avatar">
+      <dotlottie-wc 
+        src="https://lottie.host/cd084eb3-9da7-44ca-bda3-7ffe0c7a7f12/j2eTFJkWRm.lottie" 
+        style="width: 300px;height: 300px" 
+        autoplay loop>
+      </dotlottie-wc>
+    </div>
+    <h2>Perfil</h2>
+    <div class="text-box"><strong>Profissão:</strong> Aposentada, ex-auxiliar de cozinha</div>
+    <div class="text-box"><strong>Objetivo Principal:</strong> Criar sua conta Gov.br com facilidade</div>
+    <div class="text-box"><strong>Familiaridade Tecnológica:</strong> Baixa. Usa WhatsApp e Facebook, prefere interfaces simples.</div>
+  </div>
+
+  <!-- Seção 3: Frustrações -->
+  <div class="section frustracoes">
+    <div class="avatar">
+      <dotlottie-wc 
+        src="https://lottie.host/e8b9c3a3-fded-479c-ada7-d50876edc7ad/hzRsiPyFUS.lottie" 
+        style="width: 300px;height: 300px" 
+        autoplay loop>
+      </dotlottie-wc>
+    </div>
+    <h2>Frustrações e Dificuldades</h2>
+    <div class="text-box">❌ Sobrecarga de informação: muitos botões e textos na tela</div>
+    <div class="text-box">❌ Medo de errar: receio de inserir dados errados e perder acesso</div>
+    <div class="text-box">❌ Jargão técnico: termos complicados como "autenticação em duas etapas"</div>
+    <div class="text-box">❌ Processo longo e confuso: muitos campos de uma só vez</div>
+  </div>
+
+  <!-- Seção 4: Cenário Atual -->
+  <div class="section cenario-atual">
+    <div class="avatar">
+      <dotlottie-wc 
+        src="https://lottie.host/18528ad2-4454-440d-8da8-ae1fa023cc26/9yoOUC60i4.lottie" 
+        style="width: 300px;height: 300px" 
+        autoplay loop>
+      </dotlottie-wc>
+    </div>
+    <h2>Cenário Atual</h2>
+    <div class="text-box">A Dona Lúcia recebe o link do Gov.br do filho.</div>
+    <div class="text-box">Ao abrir o site no celular, encontra menu superior grande, campo de busca gigante, notícias e várias opções de login.</div>
+    <div class="text-box">Ela se sente <strong>perdida e ansiosa</strong>, sem saber por onde começar.</div>
+    <div class="text-box">Os formulários longos, termos técnicos e múltiplas opções de validação aumentam a frustração.</div>
+    <div class="text-box">Resultado: ela desiste e pede ajuda ao filho, sentindo-se <strong>dependente e insegura</strong>.</div>
+  </div>
+
+  <!-- Seção 5: Cenário Futuro -->
+  <div class="section cenario">
+    <div class="avatar">
+      <dotlottie-wc 
+        src="https://lottie.host/498bf18c-b0d1-4a5d-8090-0662f76693af/YWFy12Jw92.lottie" 
+        style="width: 300px;height: 300px" 
+        autoplay loop>
+      </dotlottie-wc>
+    </div>
+    <h2>Cenário Futuro</h2>
+    <div class="text-box">✅ Passos guiados, com no máximo 2 informações por tela</div>
+    <div class="text-box">✅ Instruções claras e letras grandes</div>
+    <div class="text-box">✅ Validação simples por reconhecimento facial com guia animado</div>
+    <div class="text-box">✅ Sensação de conquista e independência ao finalizar o cadastro</div>
+  </div>
+  <!-- Seção 6: Rodapé / Autor -->
+<div class="section rodape" style="background: linear-gradient(135deg, #0a0a0a, #1a1a1a);">
+  <h2>Informações do Autor</h2>
+  <div class="text-box">Universidade Estadual de Goiás</div>
+  <div class="text-box">Unidade Universitária de Ceres</div>
+  <div class="text-box">Curso: Sistemas para Internet</div>
+  <div class="text-box">Discente: Gabriel Araújo Lemes</div>
+</div>
+
+  <script>
+    // Animação ao rolar
+    const sections = document.querySelectorAll(".section");
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+        }
+      });
+    }, { threshold: 0.3 });
+
+    sections.forEach(section => observer.observe(section));
+  </script>
+
+</body>
+</html>
